@@ -4,12 +4,8 @@ import argparse
 
 import cv2
 import numpy as np
-from handedness_rotation import (
-    CoordinateHandedness,
-    EulerAngles,
-    IntrinsicRotationOrder,
-    RotationMatrix,
-)
+from handedness_rotation import EulerAngles, IntrinsicRotationOrder
+from rotation import RotationMatrix
 from units import AngleUnit
 
 from .method import EquirectangularProjectionMethod
@@ -88,10 +84,7 @@ def main() -> None:
         order=IntrinsicRotationOrder.ZYX,
         unit=AngleUnit.DEGREE,
     )
-    rotation_matrix = RotationMatrix(
-        value=euler_angles.rotation_matrix,
-        coordinate_handedness=CoordinateHandedness.RIGHT,
-    )
+    rotation_matrix = RotationMatrix(value=euler_angles.rotation_matrix)
     processor = params.build_processor(image=image)
     output_image = processor.run_pipeline(rotation_matrix=rotation_matrix)
     if not cv2.imwrite(args.output, output_image):
