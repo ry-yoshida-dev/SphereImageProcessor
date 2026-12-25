@@ -3,4 +3,5 @@ numpy
 matplotlib
 units @ git+https://github.com/ry-yoshida-dev/Units.git
 rotation @ git+https://github.com/ry-yoshida-dev/Rotation.git
+handedness-rotation @ git+https://github.com/ry-yoshida-dev/HandednessRotation.git
 geometry @ git+https://github.com/ry-yoshida-dev/Geometry.git
