@@ -58,7 +58,7 @@ wheels = [
 [[package]]
 name = "array-type"
 version = "0.1.0"
-source = { git = "https://github.com/ry-yoshida-dev/ArrayType.git?rev=9000dfb88da405c2bff976895afdfff6a76096b4#9000dfb88da405c2bff976895afdfff6a76096b4" }
+source = { git = "https://github.com/ry-yoshida-dev/ArrayType.git?rev=main#9000dfb88da405c2bff976895afdfff6a76096b4" }
 dependencies = [
     { name = "numpy" },
 ]
@@ -148,7 +148,7 @@ wheels = [
 [[package]]
 name = "cartesian-axis-3d"
 version = "0.0.1"
-source = { git = "https://github.com/ry-yoshida-dev/CartesianAxis3D.git#5a1268aaf146db5040f3e127c92b4431603f5a11" }
+source = { git = "https://github.com/ry-yoshida-dev/CartesianAxis3D.git?rev=main#5a1268aaf146db5040f3e127c92b4431603f5a11" }
 dependencies = [
     { name = "numpy" },
 ]
@@ -594,7 +594,7 @@ wheels = [
 [[package]]
 name = "geometry"
 version = "0.1.0"
-source = { git = "https://github.com/ry-yoshida-dev/Geometry.git#492bf4e6e90dc5297e7fa1ad7a7939fa28877f6d" }
+source = { git = "https://github.com/ry-yoshida-dev/Geometry.git?rev=auto-refactoring#5b2a95adb4da18489781c770f8e03648c5c5b3b0" }
 dependencies = [
     { name = "array-type" },
     { name = "cartesian-axis-3d" },
@@ -618,7 +618,7 @@ wheels = [
 [[package]]
 name = "handedness-rotation"
 version = "0.1.0"
-source = { git = "https://github.com/ry-yoshida-dev/HandednessRotation.git#357661ac46c1b4a72cdd05a10c38f9928f5b1b27" }
+source = { git = "https://github.com/ry-yoshida-dev/HandednessRotation.git?rev=auto-refactoring#0c9be379ec8cfed4aff032878572228413842284" }
 dependencies = [
     { name = "array-type" },
     { name = "cartesian-axis-3d" },
@@ -1837,7 +1837,7 @@ wheels = [
 [[package]]
 name = "rotation"
 version = "0.1.0"
-source = { git = "https://github.com/ry-yoshida-dev/Rotation.git#00c6116474ad082fcd1e0b69073afcbc045cbb9d" }
+source = { git = "https://github.com/ry-yoshida-dev/Rotation.git?rev=auto-refactoring#14f41e916bdaffd02b4c338080a31e13a725e8e7" }
 dependencies = [
     { name = "array-type" },
     { name = "numpy" },
@@ -2139,13 +2139,13 @@ viewer = [
 
 [package.metadata]
 requires-dist = [
-    { name = "geometry", git = "https://github.com/ry-yoshida-dev/Geometry.git" },
-    { name = "handedness-rotation", git = "https://github.com/ry-yoshida-dev/HandednessRotation.git" },
+    { name = "geometry", git = "https://github.com/ry-yoshida-dev/Geometry.git?rev=auto-refactoring" },
+    { name = "handedness-rotation", git = "https://github.com/ry-yoshida-dev/HandednessRotation.git?rev=auto-refactoring" },
     { name = "matplotlib" },
     { name = "numpy" },
     { name = "opencv-contrib-python" },
-    { name = "rotation", git = "https://github.com/ry-yoshida-dev/Rotation.git" },
-    { name = "units", git = "https://github.com/ry-yoshida-dev/Units.git" },
+    { name = "rotation", git = "https://github.com/ry-yoshida-dev/Rotation.git?rev=auto-refactoring" },
+    { name = "units", git = "https://github.com/ry-yoshida-dev/Units.git?rev=auto-refactoring" },
 ]
 
 [package.metadata.requires-dev]
@@ -2293,7 +2293,7 @@ wheels = [
 [[package]]
 name = "units"
 version = "0.1.0"
-source = { git = "https://github.com/ry-yoshida-dev/Units.git#a0bc7aab29850175234246c9fd988ff4ee57c25f" }
+source = { git = "https://github.com/ry-yoshida-dev/Units.git?rev=auto-refactoring#746b067dd27e5e3291d41fac26ef30f8fa4bc28d" }
 dependencies = [
     { name = "array-type" },
     { name = "numpy" },
