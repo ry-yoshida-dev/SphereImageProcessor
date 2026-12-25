@@ -56,6 +56,14 @@ wheels = [
 ]
 
 [[package]]
+name = "array-type"
+version = "0.1.0"
+source = { git = "https://github.com/ry-yoshida-dev/ArrayType.git?rev=9000dfb88da405c2bff976895afdfff6a76096b4#9000dfb88da405c2bff976895afdfff6a76096b4" }
+dependencies = [
+    { name = "numpy" },
+]
+
+[[package]]
 name = "ast-serialize"
 version = "0.13.1"
 source = { registry = "https://pypi.org/simple" }
@@ -585,9 +593,10 @@ wheels = [
 
 [[package]]
 name = "geometry"
-version = "0.0.1"
-source = { git = "https://github.com/ry-yoshida-dev/Geometry.git#d4040c5b63a11b6ced542f8f57a9803136ee5b60" }
+version = "0.1.0"
+source = { git = "https://github.com/ry-yoshida-dev/Geometry.git#492bf4e6e90dc5297e7fa1ad7a7939fa28877f6d" }
 dependencies = [
+    { name = "array-type" },
     { name = "cartesian-axis-3d" },
     { name = "handedness-rotation" },
     { name = "numpy" },
@@ -608,9 +617,10 @@ wheels = [
 
 [[package]]
 name = "handedness-rotation"
-version = "0.0.1"
-source = { git = "https://github.com/ry-yoshida-dev/HandednessRotation.git#42da6ebb9c7d7f653c682e51f8c339c1b7b30d34" }
+version = "0.1.0"
+source = { git = "https://github.com/ry-yoshida-dev/HandednessRotation.git#357661ac46c1b4a72cdd05a10c38f9928f5b1b27" }
 dependencies = [
+    { name = "array-type" },
     { name = "cartesian-axis-3d" },
     { name = "numpy" },
     { name = "rotation" },
@@ -1826,11 +1836,11 @@ wheels = [
 
 [[package]]
 name = "rotation"
-version = "0.0.1"
-source = { git = "https://github.com/ry-yoshida-dev/Rotation.git#c0251a4e0f3d72ec03e5ad361120d7e8a2884ce9" }
+version = "0.1.0"
+source = { git = "https://github.com/ry-yoshida-dev/Rotation.git#00c6116474ad082fcd1e0b69073afcbc045cbb9d" }
 dependencies = [
+    { name = "array-type" },
     { name = "numpy" },
-    { name = "scipy" },
 ]
 
 [[package]]
@@ -2283,10 +2293,10 @@ wheels = [
 [[package]]
 name = "units"
 version = "0.1.0"
-source = { git = "https://github.com/ry-yoshida-dev/Units.git?rev=main#f3b9a717ab2d7c86d29135a46e4eff89130e2e7b" }
+source = { git = "https://github.com/ry-yoshida-dev/Units.git#a0bc7aab29850175234246c9fd988ff4ee57c25f" }
 dependencies = [
+    { name = "array-type" },
     { name = "numpy" },
-    { name = "typing-extensions" },
 ]
 
 [[package]]
