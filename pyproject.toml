@@ -50,7 +50,13 @@ files = ["src", "tools"]
 
 [tool.uv]
 exclude-newer = "7 days"
+# Packages of the owner's own index carry no upload time, so the cooldown would hide them.
+exclude-newer-package = {array-type = false, cartesian-axis-3d = false}
 default-groups = ["dev", "viewer"]
+
+[[tool.uv.index]]
+name = "ry-yoshida-dev"
+url = "https://ry-yoshida-dev.github.io/python-index/simple/"
 
 [project.urls]
 Homepage = "https://github.com/ry-yoshida-dev/SphereImageProcessor"
