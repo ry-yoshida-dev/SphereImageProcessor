@@ -605,8 +605,8 @@ wheels = [
 
 [[package]]
 name = "geometry"
-version = "0.3.1"
-source = { git = "https://github.com/ry-yoshida-dev/Geometry.git?rev=auto-refactoring#1c06d697c44fe69a6b9442951abb3efd8d12c3b1" }
+version = "0.4.0"
+source = { git = "https://github.com/ry-yoshida-dev/Geometry.git?rev=auto-refactoring#396ac81c858c3fd704784a09573f68b09bfcba2d" }
 dependencies = [
     { name = "array-type" },
     { name = "cartesian-axis-3d" },
@@ -630,7 +630,7 @@ wheels = [
 [[package]]
 name = "handedness-rotation"
 version = "0.1.1"
-source = { git = "https://github.com/ry-yoshida-dev/HandednessRotation.git?rev=auto-refactoring#74ce2d62a2a5221f7d6249b3fea5f46ef145a60a" }
+source = { git = "https://github.com/ry-yoshida-dev/HandednessRotation.git?rev=auto-refactoring#25d304c80adef9ce22041211a10e6ad909a793ed" }
 dependencies = [
     { name = "array-type" },
     { name = "cartesian-axis-3d" },
@@ -1848,8 +1848,8 @@ wheels = [
 
 [[package]]
 name = "rotation"
-version = "0.3.0"
-source = { git = "https://github.com/ry-yoshida-dev/Rotation.git?rev=auto-refactoring#c5fcc087ebc339c59712723c6ae47a8cd3b26796" }
+version = "0.4.0"
+source = { git = "https://github.com/ry-yoshida-dev/Rotation.git?rev=auto-refactoring#e9e56b36391799a962911f19c54431801857fbe8" }
 dependencies = [
     { name = "array-type" },
     { name = "numpy" },
@@ -2305,7 +2305,7 @@ wheels = [
 [[package]]
 name = "units"
 version = "0.2.0"
-source = { git = "https://github.com/ry-yoshida-dev/Units.git?rev=auto-refactoring#bbde5c7d5b0091616259cb333432799ebc3e44e9" }
+source = { git = "https://github.com/ry-yoshida-dev/Units.git?rev=auto-refactoring#bc727d5bf1709d2270857f3ac6598862f76e3f41" }
 dependencies = [
     { name = "array-type" },
     { name = "numpy" },
