@@ -606,7 +606,7 @@ wheels = [
 [[package]]
 name = "geometry"
 version = "0.4.0"
-source = { git = "https://github.com/ry-yoshida-dev/Geometry.git?rev=auto-refactoring#396ac81c858c3fd704784a09573f68b09bfcba2d" }
+source = { git = "https://github.com/ry-yoshida-dev/Geometry.git?rev=auto-refactoring#194e94c453f4b8636d937bf0933d3d3e81caa4c9" }
 dependencies = [
     { name = "array-type" },
     { name = "cartesian-axis-3d" },
